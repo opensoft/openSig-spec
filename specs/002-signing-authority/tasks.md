@@ -46,7 +46,8 @@ provenance review, request for more evidence, supersession, and recovery.
 - [ ] T011 [US2] Implement reviewer corroboration, effective dates, requests for evidence, rejection and supersession with an expected review revision in `src/domain/authority/review.ts`. Require independently established provenance before marking a record verified. Depends on T008 and T009.
 - [ ] T012 [US2] Protect committed corporate evidence through backup, restore, retention and orphan recovery in `src/storage/backup/backup.ts`, `src/storage/backup/restore.ts` and `src/storage/retention/service.ts`. Retain evidence referenced by historical signing decisions. Depends on T010 and T011.
 - [ ] T013 [US2] Add scoped direct upload, status, review, and authorized private read routes in `src/api/authority/intake.ts` and `src/api/routes.ts`. Wire the corporate records screen in `src/authority-intake/index.html` and `src/authority-intake/main.ts` for the submitter and reviewer workflows. Depends on T010 and T011.
-- [ ] T014 [US2] Run and independently verify direct upload, review, negative access and durable recovery on the same candidate. Record exact versions, bytes, observed statuses, and the covered parts of VIK-02, VIK-06 and VIK-12 in `specs/002-signing-authority/receipts/direct-intake.md`. Depends on T012 and T013.
+- [ ] T038 [O] [US2] Register and re-freeze the standalone authority-intake-local runner mode under the approved [A-007 amendment](runner-amendment-a-007.md). The amendment lists the three frozen files, wrapper, evidence files, and bench acceptance. Depends on T013.
+- [ ] T014 [US2] Run and independently verify direct upload, review, negative access and durable recovery on the same candidate. Record exact versions, bytes, observed statuses, and the covered parts of VIK-02, VIK-06 and VIK-12 in `specs/002-signing-authority/receipts/direct-intake.md`. Depends on T012, T013 and T038.
 
 ### Second increment - Teams and SharePoint
 
